@@ -22,7 +22,7 @@ Android 向けニュース＆天気アプリ **「MyNews Free」** の Google Pl
 Android 端末にて、**同じ Google アカウント** のまま以下の 1 → 2 → 3 の順にお進みください。
 
 1. **Google グループに参加する**
-   - 👉 [テスター用 Google グループに参加](【要変更：GoogleグループURL】)
+   - 👉 [テスター用 Google グループに参加](https://groups.google.com/g/mynews-testers)
    - ※ページ内の「グループに参加」ボタンを押してください。
 2. **クローズドテストに参加（オプトイン）する**
    - 👉 [Google Play テスト参加ページ（Web）](【要変更：Play ConsoleのWeb参加リンク】)
@@ -44,7 +44,7 @@ Android 端末にて、**同じ Google アカウント** のまま以下の 1 �
 
 使ってみた感想や気づいた点（不具合・使いにくい点など）があれば、一言でも構いませんので以下のフォームよりお送りいただけますと嬉しいです。
 
-- 👉 [感想・不具合報告・相互テスト連絡フォーム（Google フォーム）](【要変更：GoogleフォームURL】)
+- 👉 [感想・不具合報告・相互テスト連絡フォーム（Google フォーム）](https://docs.google.com/forms/d/e/1FAIpQLSfwKxJHmAS7sAd0IGaeVoBUx10rnxjlYX87bOERKUp0mRp5IQ/viewform)
 
 **相互テストをご希望の開発者様へ**  
 上記フォーム、または X（旧Twitter）のリプライ／DM にてご自身のテストリンクをお知らせいただければ、こちらからも 14 日間インストール＆動作確認をさせていただきます！
