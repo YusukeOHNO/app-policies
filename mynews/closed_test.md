@@ -24,10 +24,10 @@ Android 端末にて、**同じ Google アカウント** のまま以下の 1 �
    - 👉 [テスター用 Google グループに参加](https://groups.google.com/g/mynews-testers)
    - ※ページ内の「グループに参加」ボタンを押してください。
 2. **クローズドテストに参加（オプトイン）する**
-   - 👉 [Google Play テスト参加ページ（Web）](【要変更：Play ConsoleのWeb参加リンク】)
+   - 👉 [Google Play テスト参加ページ（Web）](https://play.google.com/apps/testing/io.github.yusukeohno.mynews)
    - ※「テスターになる」ボタンを押してください。
 3. **Google Play からアプリをインストールする**
-   - 👉 [Google Play からインストール](【要変更：Play ConsoleのAndroidアプリリンク】)
+   - 👉 [Google Play からインストール](https://play.google.com/store/apps/details?id=io.github.yusukeohno.mynews)
 
 ---
 
@@ -48,7 +48,7 @@ Android 端末にて、**同じ Google アカウント** のまま以下の 1 �
 **相互テストをご希望の開発者様へ**  
 上記フォーム、または X（旧Twitter）のリプライ／DM にてご自身のテストリンクをお知らせいただければ、こちらからも 14 日間インストール＆動作確認をさせていただきます！
 
-- **X（旧Twitter）**: [【要変更：@アカウント名】](【要変更：XプロフィールURL】)
+- **X（旧Twitter）**: [@chuke3206](https://x.com/chuke3206)
 
 ---
 
