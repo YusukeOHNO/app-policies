@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>マイニュース通信</title>
+    <link>https://example.com/</link>
+    <description>アプリ紹介用の架空サンプルニュースフィードです</description>
+    <language>ja</language>
+
+    <item>
+      <title>週末は全国的に穏やかな晴天の見込み　お出かけ日和に</title>
+      <link>https://example.com/articles/sample-1</link>
+      <description>各地で高気圧に覆われ、日中は過ごしやすい陽気となる見込みです。</description>
+      <pubDate>Thu, 10 Dec 2026 04:20:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>次世代モバイル端末向け省電力チップの新技術が発表　バッテリー駆動時間が大幅向上</title>
+      <link>https://example.com/articles/sample-2</link>
+      <description>新しい省電力設計により、日常利用での消費電力を抑える技術が公開されました。</description>
+      <pubDate>Thu, 10 Dec 2026 03:45:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>都市部の新しい公園エリアが今春オープン　カフェや芝生広場を併設</title>
+      <link>https://example.com/articles/sample-3</link>
+      <description>地域の憩いの場として整備が進められていた新エリアの概要が発表されました。</description>
+      <pubDate>Thu, 10 Dec 2026 02:30:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>旬の地元野菜を使った季節限定メニュー特集　人気ベーカリーやカフェが参加</title>
+      <link>https://example.com/articles/sample-4</link>
+      <description>地域の食材を活かした期間限定フェアが今週末から開催されます。</description>
+      <pubDate>Thu, 10 Dec 2026 01:15:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>個人開発アプリを支えるオープン規格「RSS」が再注目される理由とは</title>
+      <link>https://example.com/articles/sample-5</link>
+      <description>アルゴリズムに左右されず、読みたい情報源だけを自分で選べるシンプルさが支持されています。</description>
+      <pubDate>Thu, 10 Dec 2026 00:10:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>国内リーグ開幕に向けた強化試合がスタート　若手選手の活躍に期待</title>
+      <link>https://example.com/articles/sample-6</link>
+      <description>新シーズンへ向け各チームの調整が本格化しています。</description>
+      <pubDate>Wed, 09 Dec 2026 22:30:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>在宅ワークを快適にするデスク周辺ガジェット最新トレンドまとめ</title>
+      <link>https://example.com/articles/sample-7</link>
+      <description>姿勢改善や作業効率アップに役立つコンパクトな周辺機器が人気を集めています。</description>
+      <pubDate>Wed, 09 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
